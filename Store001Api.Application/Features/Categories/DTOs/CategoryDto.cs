@@ -1,0 +1,10 @@
+using Store001Api.Domain.Enums;
+
+namespace Store001Api.Application.Features.Categories.DTOs;
+
+public record CategoryDto(
+    Guid Id,
+    string Name,
+    string Description,
+    StatusDataPolicy Status
+);

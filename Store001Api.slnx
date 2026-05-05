@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="Store001Api.Api/Store001Api.Api.csproj" />
+  <Project Path="Store001Api.Application/Store001Api.Application.csproj" />
+  <Project Path="Store001Api.Domain/Store001Api.Domain.csproj" />
+  <Project Path="Store001Api.Infrastructure/Store001Api.Infrastructure.csproj" />
+  <Project Path="Store001Api.UnitTests/Store001Api.UnitTests.csproj" />
+  <Project Path="Store001Api.IntegrationTests/Store001Api.IntegrationTests.csproj" />
+</Solution>
